@@ -1,0 +1,6 @@
+﻿nume;prenume;gen;data_nasterii;telefon;email;adresa;localitate;zona;familie;sot_sotie;masina;poate_vizita;primeste_vizite;observatii
+Popescu;Ion;frate;12.04.1975;0740111222;;Str. Florilor 10;Oradea;Nord;Popescu;Maria Popescu;da;da;;
+Popescu;Maria;sora;03.09.1978;0740111333;;Str. Florilor 10;Oradea;Nord;Popescu;Ion Popescu;nu;da;;
+Ionescu;Gheorghe;frate;1945;0259123456;;Str. Mare 5;Oradea;Centru;Ionescu;Elena Ionescu;nu;nu;;Merge greu
+Ionescu;Elena;sora;1949;0259123456;;Str. Mare 5;Oradea;Centru;Ionescu;Gheorghe Ionescu;nu;nu;;
+Stan;Ana;sora;20.11.1960;0745999888;;Bd. Dacia 20 ap. 4;Oradea;Sud;;;nu;nu;da;Bolnavă - primește vizite deși are sub 70 ani
