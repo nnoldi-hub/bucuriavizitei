@@ -14,3 +14,8 @@ Route::middleware(['signed', 'throttle:30,1'])->group(function () {
 
 // Raportul lunar, varianta de tipărit (doar pentru cei autentificați în aplicație)
 Route::get('/raport/{month}', [\App\Http\Controllers\ReportController::class, 'print'])->name('raport.print');
+
+// Lista de vestitori (tipărire / Excel / CSV) – doar pentru cei autentificați
+Route::get('/lista/tiparire', [\App\Http\Controllers\PublisherListController::class, 'print'])->name('lista.print');
+Route::get('/lista/excel', [\App\Http\Controllers\PublisherListController::class, 'xlsx'])->name('lista.xlsx');
+Route::get('/lista/csv', [\App\Http\Controllers\PublisherListController::class, 'csv'])->name('lista.csv');
